@@ -1,0 +1,8 @@
+groq
+langgraph
+langchain-core
+pydantic
+python-dotenv
+streamlit
+pytest
+requests

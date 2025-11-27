@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "medical-support-chatbot"
+version = "0.1.0"
+description = "Medical Support Chatbot using LangGraph + Streamlit + Groq"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "groq",
+    "langgraph",
+    "python-dotenv",
+    "pytest",
+    "streamlit",
+]
+
+
+[tool.pytest.ini_options]
+# Set the pythonpath to the current directory project root, so Python can correctly resolve 'src' as a package within the root.
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
