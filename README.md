@@ -13,8 +13,7 @@ This is a simple chatbot that answers general health questions and collects basi
 1. Install dependencies:
 pip install -r requirements.txt
 
-markdown
-Copy code
+
 
 2. Create a `.env` file and add your Groq API key:
 GROQ_API_KEY=your_api_key_here
@@ -25,8 +24,7 @@ Copy code
 ## Run the App
 streamlit run src/web/streamlit_app.py
 
-pgsql
-Copy code
+
 
 ## Example JSON Output
 ```json
